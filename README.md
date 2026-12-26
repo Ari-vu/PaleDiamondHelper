@@ -6,6 +6,7 @@ This is an open source application made for windows pc.
 It takes pobb.in , poe.ninja, etc shareable build codes and provides a table of affinities currently in your build.
 
 NO login/ registration or sharing of credentials is required. it only needs build share from poeninja or pob
+
 Made with Google Gemini
 
 Steps to use:
